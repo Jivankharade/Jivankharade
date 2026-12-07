@@ -2,10 +2,6 @@
   <img src="./assets/profile-banner.svg" alt="Animated profile banner for Gaurav Kharade" width="100%" />
 </div>
 
-<div align="center">
-  <img src="https://github.com/Jivankharade.png?size=256" alt="Gaurav Kharade's GitHub profile picture" width="128" />
-</div>
-
 ## Hi, I’m Gaurav 👋
 
 I’m a Computer Engineering student in Pune focused on backend development. I build software across APIs, web apps, and desktop tools, and I’m exploring practical AI and scalable system design.
