@@ -18,6 +18,14 @@ I’m a Computer Engineering student in Pune focused on backend development. I b
 
 Java · Spring Boot · TypeScript · JavaScript · Python · React · SQL · Git
 
+## Contribution animation
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Jivankharade/Jivankharade/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Jivankharade/Jivankharade/output/github-contribution-grid-snake.svg" />
+  <img alt="Animated snake moving across my GitHub contribution graph" src="https://raw.githubusercontent.com/Jivankharade/Jivankharade/output/github-contribution-grid-snake.svg" />
+</picture>
+
 ## Find me
 
 Portfolio: [gauravkharade.vercel.app](https://gauravkharade.vercel.app)
